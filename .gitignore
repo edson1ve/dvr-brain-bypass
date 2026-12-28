@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Salidas de la PoC
+eventos.jsonl
+*.jsonl
+clips/
+
+# Configuración local (puede contener credenciales del sitio: nunca al repo)
+poc/config.json
+config.json
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
